@@ -1,0 +1,9 @@
+# Secrets: keep API keys out of the repo
+.env
+.env.*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
